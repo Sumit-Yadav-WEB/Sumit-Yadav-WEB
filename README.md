@@ -68,7 +68,7 @@
 ### 📈 Contribution Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sumit-Yadav-WEB&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.onrender.com/graph?username=Sumit-Yadav-WEB&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph" width="100%" />
 </p>
 
 ---
